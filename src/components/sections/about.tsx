@@ -22,7 +22,7 @@ const accordionItems = [
     {
         value: "item-2",
         title: "Our Mission",
-        content: "To provide zero defect precision machined components for aerospace, avionics and airborne system and ensuring zero wastage to achieve INR 10 Crore turnover by 2030.",
+        content: "To provide zero defect precision machined components for aerospace, avionics and airborne system and ensuring zero wastage",
         icon: <Rocket className="w-5 h-5 text-accent" />
     },
     {
