@@ -7,34 +7,39 @@ import Image from 'next/image';
 import { useIntersectionObserver } from '@/hooks/use-intersection-observer';
 import { cn } from '@/lib/utils';
 
-const aboutText = `AIRWING TECHNOLOGIES is a small scale engineering industry registered under MSME. We are into manufacturing and machining of Aerospace and special purpose components for an engineering industry.
-AIRWING TECHNOLOGIES was formed in 2022. Managed by an experienced team of highly skilled in CNC field and dedicated Tool Room personal specialized in design and manufacturing of Aerospace components.
-We have a group of passion CAM programmer, strict quality control management, state of art CAD-CAM system and highly precision CNC milling machines to take project from concept to completion with total efficiency.
-We have spare capacity to accommodate more job and we have full-fledged quality control room with all necessary measuring instruments. The instruments are calibrated periodically as per standard practice at the approved labs are the calibrated centers. We have necessary qualified man power in the design, quality and production areas and we work around the clock.`;
+const aboutText = `Established in 2022 and registered under MSME, Airwing Technologies is a precision engineering company focused on the manufacturing and machining of defense and aerospace products besdies special-purpose components.
+Our leadership and team comprises of highly experienced and skilled in CNC field, dedicated quality control and tool room personal specialized in design and manufacturing of Aerospace components.
+Our state of art 10,000+ Sqft epoxy floored facility is equipped with advanced CAD-CAM systems, dedicated quality offices. Our precision machines range up to 6000 X 2500 X 800 mm empowering high accuracy manufacturing wit unmatched quality, reliability and timely delivery. Our facility ensures secured material storage, safe material handling and identification by batch and grade.
+We have a group of passionate CAM programmer, strict quality control management, state of art CAD-CAM system and highly precision CNC milling machines to take project from concept to completion with total efficiency.`;
 
 const accordionItems = [
     {
         value: "item-1",
-        title: "Our Commitment and Vision",
-        content: "We embrace the challenge of finding timely, accurate solution to intricate design and tooling problems, by constantly investing in new technology tools and equipment’s and upgrading the skill of our employees. We are a people centric organization set out to achieve collective success for our customers, employees and management by ethical means and with high integrity.",
+        title: "Our Mission",
+        content: "To design and manufacture high-precision worldclass systems for defense, aerospace, and avionics,ensuring zero-defect quality and reliability.
+        Committed to deliver innovative, technology-driven solutions that promote sustainable growth and global well-being",
         icon: <Eye className="w-5 h-5 text-accent" />
     },
     {
         value: "item-2",
-        title: "Our Mission",
-        content: "To provide zero defect precision machined components for aerospace, avionics and airborne system and ensuring zero wastage",
+        title: "Our Vision",
+        content: "Guided by a spirit of innovation, we aspire to be a global leader in advanced engineering and manufacturing across industries.
+        Trusted for excellence, we strive to set industry benchmarks, delivering sustainable, global solutions that enhance security, productivity, efficiency, while fostering shared success for employees and customers worldwide ",
         icon: <Rocket className="w-5 h-5 text-accent" />
     },
     {
         value: "item-3",
         title: "Our Focus",
-        content: "Design development for new products in AEROSPACE INDUSTRY.\nManufacture and supply of sub-assemblies and high precision components to Indian and overseas customers.\nTo develop high quality low-cost export items engineering applications.\nProviding of measurement service portable Height Gauge.",
+        content: "Design and manufacturing of high precision, export quality products in the aerospace industry.
+            Supply of sub-assemblies and high precision components to global customers.
+            Develop global compliant and cost optimized engineering applications item with a portable height gauge.",
         icon: <Target className="w-5 h-5 text-accent" />
     },
     {
         value: "item-4",
         title: "Our Quality Policy",
-        content: "We at AIRWING TECHNOLOGIES are committed to total customer’s satisfaction in terms of quality, delivery and services through state of the art engineering techniques. Also strive for continual improvement in quality management system, technology, process and competency.",
+        content: "An ISO 9001-2015 and AS 9001 D certified company.
+            At Airwing Technologies, we are committed to customer satisfaction by timely delivering superior quality and reliable service. We continuously enhance our systems, adopt global standards, advanced technologies, refine our expertise to provide innovative and efficient solutions for evolving industry needs.",
         icon: <ShieldCheck className="w-5 h-5 text-accent" />
     },
     {
