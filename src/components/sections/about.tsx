@@ -17,14 +17,14 @@ const accordionItems = [
         value: "item-1",
         title: "Our Mission",
         content: "To design and manufacture high-precision worldclass systems for defense, aerospace, and avionics,ensuring zero-defect quality and reliability.
-        Committed to deliver innovative, technology-driven solutions that promote sustainable growth and global well-being",
+        Committed to deliver innovative, technology-driven solutions that promote sustainable growth and global well-being.",
         icon: <Eye className="w-5 h-5 text-accent" />
     },
     {
         value: "item-2",
         title: "Our Vision",
         content: "Guided by a spirit of innovation, we aspire to be a global leader in advanced engineering and manufacturing across industries.
-        Trusted for excellence, we strive to set industry benchmarks, delivering sustainable, global solutions that enhance security, productivity, efficiency, while fostering shared success for employees and customers worldwide ",
+        Trusted for excellence, we strive to set industry benchmarks, delivering sustainable, global solutions that enhance security, productivity, efficiency, while fostering shared success for employees and customers worldwide.",
         icon: <Rocket className="w-5 h-5 text-accent" />
     },
     {
