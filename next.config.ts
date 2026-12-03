@@ -1,22 +1,23 @@
 import type {NextConfig} from 'next';
 
+// The site moved to airwingtechnologies.co. Every URL on this deployment
+// (airwingtechnologies.com, www, and the vercel.app alias) permanently
+// redirects to the new home page, so search engines transfer the ranking.
 const nextConfig: NextConfig = {
-  /* config options here */
   typescript: {
     ignoreBuildErrors: true,
   },
   eslint: {
     ignoreDuringBuilds: true,
   },
-  images: {
-    remotePatterns: [
+  async redirects() {
+    return [
       {
-        protocol: 'https',
-        hostname: 'placehold.co',
-        port: '',
-        pathname: '/**',
+        source: '/:path*',
+        destination: 'https://airwingtechnologies.co/',
+        permanent: true,
       },
-    ],
+    ];
   },
 };
 

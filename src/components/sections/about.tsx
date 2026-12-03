@@ -16,30 +16,30 @@ const accordionItems = [
     {
         value: "item-1",
         title: "Our Mission",
-        content: "To design and manufacture high-precision worldclass systems for defense, aerospace, and avionics,ensuring zero-defect quality and reliability.
-        Committed to deliver innovative, technology-driven solutions that promote sustainable growth and global well-being.",
+        content: `To design and manufacture high-precision worldclass systems for defense, aerospace, and avionics,ensuring zero-defect quality and reliability.
+        Committed to deliver innovative, technology-driven solutions that promote sustainable growth and global well-being.`,
         icon: <Eye className="w-5 h-5 text-accent" />
     },
     {
         value: "item-2",
         title: "Our Vision",
-        content: "Guided by a spirit of innovation, we aspire to be a global leader in advanced engineering and manufacturing across industries.
-        Trusted for excellence, we strive to set industry benchmarks, delivering sustainable, global solutions that enhance security, productivity, efficiency, while fostering shared success for employees and customers worldwide.",
+        content: `Guided by a spirit of innovation, we aspire to be a global leader in advanced engineering and manufacturing across industries.
+        Trusted for excellence, we strive to set industry benchmarks, delivering sustainable, global solutions that enhance security, productivity, efficiency, while fostering shared success for employees and customers worldwide.`,
         icon: <Rocket className="w-5 h-5 text-accent" />
     },
     {
         value: "item-3",
         title: "Our Focus",
-        content: "Design and manufacturing of high precision, export quality products in the aerospace industry.
+        content: `Design and manufacturing of high precision, export quality products in the aerospace industry.
             Supply of sub-assemblies and high precision components to global customers.
-            Develop global compliant and cost optimized engineering applications item with a portable height gauge.",
+            Develop global compliant and cost optimized engineering applications item with a portable height gauge.`,
         icon: <Target className="w-5 h-5 text-accent" />
     },
     {
         value: "item-4",
         title: "Our Quality Policy",
-        content: "An ISO 9001-2015 and AS 9001 D certified company.
-            At Airwing Technologies, we are committed to customer satisfaction by timely delivering superior quality and reliable service. We continuously enhance our systems, adopt global standards, advanced technologies, refine our expertise to provide innovative and efficient solutions for evolving industry needs.",
+        content: `An ISO 9001-2015 and AS 9001 D certified company.
+            At Airwing Technologies, we are committed to customer satisfaction by timely delivering superior quality and reliable service. We continuously enhance our systems, adopt global standards, advanced technologies, refine our expertise to provide innovative and efficient solutions for evolving industry needs.`,
         icon: <ShieldCheck className="w-5 h-5 text-accent" />
     },
     {
